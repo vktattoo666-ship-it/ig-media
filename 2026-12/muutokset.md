@@ -6,3 +6,4 @@
 - Tekstit 10., 12., 15., 17., 19. ja 29.12.: työ ensimmäiselle riville, tarjous sen jälkeen.
 - 4.12. kuva (feed_3405) ja 6.12. reel (IMG_2961) eivät näy tilillä. Syy ei tiedossa; ei julkaista uudelleen ilman Villen lupaa.
 - Voimassa: Ville hyväksyi 10.12., ja "Instagram-julkaisut joulukuu" lukee nyt tämän haaran schedule.json-tiedostoa.
+- Ville hyväksyi puuttuvien uudelleenjulkaisun: tiimalasikuva 11.12. ilta ja hirvi-reel 13.12. ilta, alkuperäisillä teksteillä ja tiedostoilla.
