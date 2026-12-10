@@ -5,4 +5,4 @@
 - Reelit 15.12., 17.12. ja 29.12.: alkuun kolme nopeaa lähikuvaa, loppu 1,25-kertaisella nopeudella (`_v2`).
 - Tekstit 10., 12., 15., 17., 19. ja 29.12.: työ ensimmäiselle riville, tarjous sen jälkeen.
 - 4.12. kuva (feed_3405) ja 6.12. reel (IMG_2961) eivät näy tilillä. Syy ei tiedossa; ei julkaista uudelleen ilman Villen lupaa.
-- **EI VIELÄ VOIMASSA:** tehtävä "Instagram-julkaisut joulukuu" julkaisee yhä oman ohjeensa alkuperäisen listan. Tämän haaran schedule.json tulee käyttöön vasta, kun Ville hyväksyy tehtävän ohjeen vaihdon. Raportoi muutokset siihen asti ehdotuksina ja muistuta puuttuvasta hyväksynnästä.
+- Voimassa: Ville hyväksyi 10.12., ja "Instagram-julkaisut joulukuu" lukee nyt tämän haaran schedule.json-tiedostoa.
